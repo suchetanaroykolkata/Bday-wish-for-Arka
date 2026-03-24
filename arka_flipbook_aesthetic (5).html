@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Flip Book for Arka</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7, #c3cfe2);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.book {
+    width: 340px;
+    height: 480px;
+    perspective: 1400px;
+    position: relative;
+}
+
+.page {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background: linear-gradient(160deg, #ffffff, #ffe6f0);
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    padding: 25px;
+    box-sizing: border-box;
+    cursor: pointer;
+    transform-origin: left;
+    transition: transform 0.9s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.page h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+}
+
+.cover img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.page.flipped {
+    transform: rotateY(-180deg);
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="https://www2.cs.uic.edu/~i101/SoundFiles/StarWars60.wav" type="audio/mpeg">
+</audio>
+
+<div class="book">
+
+<div class="page cover">
+<h1>Happy Birthday Arka 💝🎉</h1>
+<img src="https://via.placeholder.com/300x200.png?text=Your+Photo+Here">
+<p>~A little book from Suchetana :)<br>Tap to open 💫</p>
+</div>
+
+<div class="page">(Page 1)<br>Thank you with all my heart, for staying with me so far, for understanding me so deeply. I just can notttt thank you enough for doing all these and I don't quite know how you actually manage to do all these.</div>
+
+<div class="page">(Page 2)<br>I don't know, is this alright to write you up all these in a birthday wish, but let me, if I am... Because we don't always know, what's there in future, so in case I don't get chances to tell you all these...listen to me now hihi.</div>
+
+<div class="page">(Page 3)<br>Actually, the purpose of writing is not to get any answers from you, I just want to let you know, that vaiiii, you do mean a lot just by being you.</div>
+
+<div class="page">(Page 4)<br>From my childhood, I have been carrying a hidden self, who had a lot to talk to but none to share. And then I was left with no options other than to love silence and loneliness...and now I do love silence for sure. But probably I love sharing all the things with you more. And I love the way, you want to listen to, even more.</div>
+
+<div class="page">(Page 5)<br>Sometimes I'm left overloaded with gratitude, for how beautifully you hear me out, without me asking you to, without me urging you to. That's so serene.</div>
+
+<div class="page">(Page 6)<br>After getting exhausted to be a damn "strong independent" woman, all day long, just to protect myself from the harsh world, end of the day, I can finally outburst to you with my eyes flooding with tears.</div>
+
+<div class="page">(Page 7)<br>Coz it's only you, whom, I thought, I can allow to sneak into my childish self, or the stages of mine where I broke damn down, ...And I'm never urging you to stay with me forever, or holding you back to me, just because I feel at home only with you.</div>
+
+<div class="page">(Page 8)<br>And bro, sorry too if I've ever cureated any thing that made you hesitate, confused or even sad, knowingly or unknowingly. Coz, sometimes I realise that probably I overshare or something although you never complained, but I'm still pretty unsure if you seriously don't bother by me oversharing every detail.</div>
+
+<div class="page">(Page 9)<br>You've gifted me the best friendship ever....I swear. Essentially, you defined what a "Best friend" should mean and does mean....so now you became a whole damn definition of "Best friend" to me....That's all I'm gonna remember about you.</div>
+
+<div class="page">(Page 10)<br>Nevertheless I'm sure, you will do absolutely greattt in future. We all are already so proud of you, and I firmly believe that, you'll give us even more reasons to be, in future...Bestest of luck 🤞🏻 for NEET, all your hard works will pay you off ...hope you find your dream college.</div>
+
+<div class="page">(Page 11)<br>Stay happy and healthy....Let more people flourish with your vibrance....you truly bring so much sunshine to this world...Neither did I meet someone like you, nor am I going to, and nor do I want to meet tbh.</div>
+
+<div class="page">(Page 12)<br>Hearts like yours, deserve so much happiness, so much love, so much light and so much blessings...Hope you find them in the world 🌎! Hope you get every single thing, you wish for and you work for.</div>
+
+<div class="page">(Page 13)<br>(Bro, pardon me for keeping you read for so long, when I write to you, I just forget how to stop, such a bad habit, i made my own🥲)</div>
+
+<div class="page">(Page 14)<br>Congratulating you once again on your day with warmest of wishes. May love and flowers blossom in your way of life 🩷🌸.<br>~Suchetana.</div>
+
+</div>
+
+<script>
+const pages = document.querySelectorAll('.page');
+let current = 0;
+
+pages.forEach((page, index) => {
+    page.style.zIndex = pages.length - index;
+    page.addEventListener('click', () => {
+        if (index === current) {
+            page.classList.add('flipped');
+            current++;
+        }
+    });
+});
+</script>
+
+</body>
+</html>
